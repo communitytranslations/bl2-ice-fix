@@ -15,18 +15,24 @@ the camera. With the fix, the deep layer stays under the surface at every angle.
   [Borderlands 2 mod manager / SDK](https://github.com/bl-sdk/willow2-mod-manager) ships one (its `ddraw.dll`). The fix itself does not
   use Python or any SDK feature: it only needs to be loaded.
 
+## Download
+
+Get `bl2_ice_fix.dll` from the [Releases page](https://github.com/communitytranslations/bl2-ice-fix/releases). The
+current version is **0.9.0, a pre-release**: it works in game on Linux, but it has not been tested on native Windows
+yet. Each release lists the SHA-256 of the DLL, so you can check your download.
+
 ## Status
 
 | Platform | Status |
 |---|---|
 | Linux, Steam + Proton (DXVK), NVIDIA | Tested in game |
-| Windows | **Not tested yet.** It should work, but reports are welcome. |
+| Windows (native) | **Not tested yet.** It should work, but reports are welcome. |
 | With ReShade, overlays or other Direct3D 9 mods | Not tested |
 
 ## Installation
 
 1. Install the plugin loader (for example, the mod SDK) if you do not have it yet.
-2. Copy `bl2_ice_fix.dll` into `Borderlands 2\Binaries\Win32\Plugins\`.
+2. Copy `bl2_ice_fix.dll` (from the [Releases page](https://github.com/communitytranslations/bl2-ice-fix/releases)) into `Borderlands 2\Binaries\Win32\Plugins\`.
 3. **Linux / Proton only:** the SDK's loader is a `ddraw.dll`, so Wine must use it instead of its own. Add this to the
    game's launch options in Steam:
 
