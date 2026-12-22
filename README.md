@@ -127,6 +127,14 @@ affected.
 **Does it work with Borderlands: The Pre-Sequel?** No. The table only covers the Borderlands 2 shaders. In another
 game nothing would match, and the DLL would do nothing.
 
+## AI disclosure
+
+This project was developed with the help of an AI coding assistant (Claude, by Anthropic). The assistant wrote most of
+the code and of this README, and another AI model reviewed the code. The author directed the work and tested the fix in
+game. The checks described under [Building](#building) are part of the repository and can be run by anyone.
+
+As with any pre-release, please report problems in the issues.
+
 ## License
 
 MIT; see [LICENSE](LICENSE). Borderlands 2 is a trademark of its owners; this project is not affiliated with or
