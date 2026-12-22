@@ -6,7 +6,9 @@ The ice material draws a deep layer under the surface. In the stock game, this l
 the screen. Towards the edges it rises up to the surface, so frozen lakes look like the inside of a bowl that follows
 the camera. With the fix, the deep layer stays under the surface at every angle.
 
-<!-- Before/after video: to be added. -->
+This repository has no screenshots yet. To see what the bug looks like and why it happens, watch
+[Fixing Borderlands 2's Ice Shader](https://www.youtube.com/watch?v=dfjsXlbvxGs) by Dooge on YouTube. That video is
+not made by the author of this project and is not affiliated with it; it is linked only to help understand the fix.
 
 ## Requirements
 
