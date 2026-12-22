@@ -15,7 +15,7 @@
 
 #include "ice_patch.h"
 
-#define VERSION "1.0.0"
+#define VERSION "0.9.0"
 
 typedef IDirect3D9* (WINAPI *create9_fn)(UINT);
 typedef HRESULT (STDMETHODCALLTYPE *createdev_fn)(IDirect3D9*, UINT, D3DDEVTYPE, HWND, DWORD, D3DPRESENT_PARAMETERS*, IDirect3DDevice9**);

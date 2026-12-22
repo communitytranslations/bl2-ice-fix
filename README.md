@@ -43,7 +43,7 @@ The DLL writes `bl2_ice_fix.log` next to itself. After visiting an icy area (for
 contain lines like:
 
 ```
-bl2_ice_fix 1.0.0: 19 ice shaders known
+bl2_ice_fix 0.9.0: 19 ice shaders known
 import Direct3DCreate9: hooked
 IDirect3D9::CreateDevice: hooked
 IDirect3DDevice9::CreatePixelShader: hooked
